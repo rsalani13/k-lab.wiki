@@ -334,10 +334,17 @@ cat("\nAnalysis complete!\n")
 ```
 > this returns an IBS [Identity by State, which means two individuals carry the exact same allele (DNA variant)] pairwise chart and an ibs similarity matrix
 
+(these are optional things to move forward with to analyze the population structure)
 this is the plan from here:
+
 01_pairwise_comparisons.R
+
 02_IBS_heatmap.R
+
 03_PCA.R
+
 04_hierarchical_clustering.R
+
 05_diversity_statistics.R
+
 06_accession_genetic_distance.R
