@@ -1,34 +1,9 @@
 skip file conversion cuz i have that
 
-
 K's script includes GWAS section performed in R and some gene annotation connecting to soybase; wait on that. requires different script
 
-
-check how many SNPs were filtered out 
-```
-wc -l soybean_117.bim
-
-wc -l soybean_117_filtered.bim
-```
 right now filters take out 5% of one thing and 10% of two other things - i think i just want 5% for all 
 
-
-
-important: 
-
-Section A: Recover the physical location of significant blocks
-The next section attempts to connect significant GAPIT markers to the original PLINK block information.
-
-For each significant block, it retrieves:
-- Chromosome.
-- Starting position.
-- Ending position.
-- Block size.
-- Number of SNPs.
-- SNP IDs.
-- P-value.
-- Effect size, if available.
-- Minor allele frequency, if available.
 
 here are key stats from this script
 ```
@@ -46,6 +21,7 @@ filter_args <- c(
 
 
 okay anyway here's code from chat, it also converted blocks to a BED file that i can attach to Jbrowse (wm82 v2)
+> performed in R, PLINK 1.9
 ```
 
 # ============================================================
@@ -192,3 +168,7 @@ write.table(
 That being said, there are so many blocks. like a lot. idk if thats right. 
 
 Looking at jbrowse; there are like 40 blocks between the two chromosome 8 peaks. 
+
+Im not sure where to go with this information until i know where there might be big region differences. The regions i'm looking at are split between blocks. small region with one peak is 2 blocks, big region w 2 peaks is 40+ blocks. (based on 11-11 gwas; binary pca0 and meng pca1)
+
+I'm gonna run genome comparison i think. just with the ~9million bp surrounding the two peaks
