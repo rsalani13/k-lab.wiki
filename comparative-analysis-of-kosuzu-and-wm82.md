@@ -113,7 +113,5 @@ Williams 82 | 16,042,712–16,048,220
 
 <img width="1490" height="900" alt="image" src="https://github.com/user-attachments/assets/b3514ee0-088f-472e-a8c1-46abe5d6594c" />
 
-
-
-
-
+### next steps ###
+I think next steps are to isolate the inverted region and the gap at the other QTL to figure out their range and continuity... idk
