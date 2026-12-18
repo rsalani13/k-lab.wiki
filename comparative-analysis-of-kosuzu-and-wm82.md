@@ -1,4 +1,5 @@
 done on isaac
+/lustre/isaac24/proj/UTK0377/Rachel/kosuzu_wm82_comparison
 
 ```
 conda activate snps
