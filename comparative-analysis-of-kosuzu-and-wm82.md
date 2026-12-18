@@ -80,6 +80,7 @@ show-coords -rcl \
 ```
 
 downloaded the png, theres an inversion at one of my qtls
+<img width="663" height="663" alt="image" src="https://github.com/user-attachments/assets/3ca29a35-03f6-4ff7-9a6c-eedb5c5fcce8" />
 
 identify the inversed bits
 ```
@@ -87,7 +88,7 @@ awk 'NR>5 && $1 ~ /^[0-9]+$/ && $3 > $4' \
 > kosuzu_v_wm82_chr8_regionA.coords > reverse_alignments.txt
 ``` 
 
-based on the picture, the inversion is a bit before relative position 7,000,000
+based on the picture, there's a big inversion a bit before relative position 7,000,000
 Kosuzu start | Kosuzu end | Wm82 start | Wm82 end | Alignment length (Kosuzu) | Alignment length (Wm82) | Percent identity
 -- | -- | -- | -- | -- | -- | -- 
  6841047 | 6875076  |  6755303 | 6789241  |    34030  |  33939  |    99.55  
@@ -101,6 +102,16 @@ Kosuzu start | Kosuzu end | Wm82 start | Wm82 end | Alignment length (Kosuzu) | 
  7040051 | 7070030  |  6986346 | 7016290  |    29980 |   29945  |    98.87  
  7075832 | 7085619  |  7023841 | 7033583  |     9788   |  9743  |    99.22  
 
+
+for 90% one
+Genome | Absolute coordinates
+-- | --
+Kosuzu | 16,188,665–16,194,124
+Williams 82 | 16,042,712–16,048,220
+
+
+
+<img width="1490" height="900" alt="image" src="https://github.com/user-attachments/assets/b3514ee0-088f-472e-a8c1-46abe5d6594c" />
 
 
 
